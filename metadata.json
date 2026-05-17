@@ -1,0 +1,8 @@
+{
+  "name": "M&M (Memory & Match)",
+  "description": "A cute, modern, and addictive memory puzzle game with colorful themes, satisfying animations, and progressive challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
